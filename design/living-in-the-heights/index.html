@@ -382,7 +382,7 @@ a{color:#A51F26}a:hover{color:#7E141A}
 <div style="display: flex; flex-direction: column; gap: 8px; padding: 0 4px">
 
 <h3 style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-variation-settings: 'SOFT' 50; font-weight: 700; font-size: 24px; line-height: 1.15; color: #3A1A17">New Heights openings to try this season</h3>
-<p style="margin: 0; font-size: 16px; line-height: 1.5; color: #5A2A24">Love Croissants, Angie’s Pizza, The Green Room and more.</p>
+<p style="margin: 0; font-size: 16px; line-height: 1.5; color: #5A2A24">Little Bird, Kōri, Burger Chan and more.</p>
 <a class="more" href="food.html" style="margin-top: 4px">See the openings <span aria-hidden="true">→</span></a>
 </div>
 </article>
@@ -391,7 +391,7 @@ a{color:#A51F26}a:hover{color:#7E141A}
 <div style="display: flex; flex-direction: column; gap: 8px; padding: 0 4px">
 
 <h3 style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-variation-settings: 'SOFT' 50; font-weight: 700; font-size: 24px; line-height: 1.15; color: #3A1A17">Who’s playing the Heights Theater</h3>
-<p style="margin: 0; font-size: 16px; line-height: 1.5; color: #5A2A24">They Might Be Giants, Hayes Carll, The Lemon Twigs and more.</p>
+<p style="margin: 0; font-size: 16px; line-height: 1.5; color: #5A2A24">Jack Ingram, The Lemon Twigs, KT Tunstall and more.</p>
 <a class="more" href="music.html" style="margin-top: 4px">Music calendar <span aria-hidden="true">→</span></a>
 </div>
 </article>
@@ -500,10 +500,10 @@ a{color:#A51F26}a:hover{color:#7E141A}
 </div>
 </div>
 <div style="display: flex; align-items: center; gap: 18px; padding: 22px 0; border-top: 1px solid rgba(251,244,234,.25); min-width: 0">
-<img src="assets/events/hayes-carll.jpg" alt="Hayes Carll" loading="lazy" style="flex: none; width: 76px; height: 76px; border-radius: 999px; background: #C9513A; border: 3px solid #FFBEA1;     ;object-fit:cover;display:block;filter:saturate(.9) contrast(.96) brightness(1.03)">
+<img src="assets/events/alejandro-escovedo.jpg" alt="Alejandro Escovedo" loading="lazy" style="flex: none; width: 76px; height: 76px; border-radius: 999px; background: #C9513A; border: 3px solid #FFBEA1;     ;object-fit:cover;display:block;filter:saturate(.9) contrast(.96) brightness(1.03)">
 <div style="display: flex; flex-direction: column; gap: 6px; min-width: 0">
-<span style="font-family: 'Playfair Display', Georgia, serif; font-weight: 700; font-size: 26px; line-height: 1.1; color: #FBF4EA">Hayes Carll</span>
-<span style="font-family: Lora, Georgia, serif; font-style: italic; font-size: 16px; line-height: 1.5; color: #FCD4DD">Two holiday nights at the Heights Theater.</span>
+<span style="font-family: 'Playfair Display', Georgia, serif; font-weight: 700; font-size: 26px; line-height: 1.1; color: #FBF4EA">Alejandro Escovedo</span>
+<span style="font-family: Lora, Georgia, serif; font-style: italic; font-size: 16px; line-height: 1.5; color: #FCD4DD">With the Electric Saints at the Heights Theater, Dec. 17.</span>
 </div>
 </div>
 <div style="display: flex; align-items: center; gap: 18px; padding: 22px 0; border-top: 1px solid rgba(251,244,234,.25); min-width: 0">
@@ -517,7 +517,7 @@ a{color:#A51F26}a:hover{color:#7E141A}
 <img src="assets/events/jack-ingram.jpg" alt="Jack Ingram" loading="lazy" style="flex: none; width: 76px; height: 76px; border-radius: 999px; background: #C9513A; border: 3px solid #FFBEA1;     ;object-fit:cover;display:block;filter:saturate(.9) contrast(.96) brightness(1.03)">
 <div style="display: flex; flex-direction: column; gap: 6px; min-width: 0">
 <span style="font-family: 'Playfair Display', Georgia, serif; font-weight: 700; font-size: 26px; line-height: 1.1; color: #FBF4EA">Jack Ingram</span>
-<span style="font-family: Lora, Georgia, serif; font-style: italic; font-size: 16px; line-height: 1.5; color: #FCD4DD">An acoustic holiday show the night of Lights in the Heights.</span>
+<span style="font-family: Lora, Georgia, serif; font-style: italic; font-size: 16px; line-height: 1.5; color: #FCD4DD">An acoustic holiday show with Waylon Payne the night of Lights in the Heights.</span>
 </div>
 </div>
 </div>
@@ -714,12 +714,12 @@ a{color:#A51F26}a:hover{color:#7E141A}
 <script>
 
 function calModel(EV, view, w, m, cat) {
-  var DAY = 86400000, base = Date.UTC(2026, 10, 9); /* Monday, Nov 9, 2026 */
+  var DAY = 86400000, base = Date.UTC(2026, 11, 7); /* Monday, Dec 7, 2026 */
   var MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-  var MONTHS = ['November', 'December'], MIDX = [10, 11];
+  var MONTHS = ['December', 'January', 'February'], MIDX = [11, 0, 1];
   var WDL = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
   var WDS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
-  var weeks = 7;
+  var weeks = 9;
   cat = cat || 'All';
   w = Math.max(0, Math.min(weeks - 1, w || 0));
   m = Math.max(0, Math.min(MONTHS.length - 1, m || 0));
@@ -743,11 +743,11 @@ function calModel(EV, view, w, m, cat) {
     out.canPrev = w > 0; out.canNext = w < weeks - 1;
   } else {
     items = list.filter(function (e) { return new Date(ts(e[0])).getUTCMonth() === MIDX[m]; }).map(card);
-    out.label = MONTHS[m] + ' 2026';
+    out.label = MONTHS[m] + ' ' + (MIDX[m] >= 10 ? 2026 : 2027);
     out.canPrev = m > 0; out.canNext = m < MONTHS.length - 1;
   }
   out.has = items.length > 0; out.none = !out.has;
-  out.featured = items[0] || card(['2026-11-09', '', '', '']);
+  out.featured = items[0] || card(['2026-12-07', '', '', '']);
   out.rest = items.slice(1);
   out.hasRest = out.rest.length > 0;
   out.count = items.length === 1 ? '1 event' : items.length + ' events';
@@ -757,7 +757,7 @@ function calModel(EV, view, w, m, cat) {
 class Component extends DCLogic {
 constructor(props) { super(props); this.state = { i: 0, h: 0, cv: 'week', cw: 0, cm: 0, cc: 'All', menu: false }; }
 renderVals() {
-var EV = [["2026-11-10","They Might Be Giants (night 1)","The Heights Theater","Music"],["2026-11-11","They Might Be Giants (night 2)","The Heights Theater","Music"],["2026-11-12","Tommy Castro & The Painkillers with GA-20","The Heights Theater","Music"],["2026-11-13","Trish Toledo with Los Tranquilos","The Heights Theater","Music"],["2026-11-14","Garrison Keillor Tonight","The Heights Theater","Talk"],["2026-11-15","On Cinema: Five Bags of Popcorn Tour","The Heights Theater","Comedy"],["2026-11-15","Emma Ogier with Harrison Whitford and Alysia Josephine","White Oak Music Hall","Music"],["2026-11-16","New Constellations: It Comes In Waves Tour","The Heights Theater","Music"],["2026-11-18","Tab Benoit with Jesse Dayton","The Heights Theater","Music"],["2026-11-19","North Mississippi Allstars","The Heights Theater","Music"],["2026-11-20","Bahamas with Sister Ray","The Heights Theater","Music"],["2026-11-22","Heights Mercantile Farmers Market","Heights Mercantile","Market"],["2026-11-24","King of Drag","White Oak Music Hall","Arts"],["2026-11-25","Ripe","The Heights Theater","Music"],["2026-11-27","The Reverend Horton Heat with Los Skarnales","The Heights Theater","Music"],["2026-11-28","Nacho Redondo: Terapia de Grupo","The Heights Theater","Comedy"],["2026-12-01","The Moth Houston GrandSLAM","The Heights Theater","Storytelling"],["2026-12-03","American Aquarium with David Wimbish","The Heights Theater","Music"],["2026-12-04","Hayes Carll: Grateful for Christmas (night 1)","The Heights Theater","Holiday"],["2026-12-05","22nd Annual Heights Holiday Market","935 Harvard St.","Holiday"],["2026-12-05","Hayes Carll: Grateful for Christmas (night 2)","The Heights Theater","Holiday"],["2026-12-06","The Milk Carton Kids Holiday Tour","The Heights Theater","Holiday"],["2026-12-06","Bella White","White Oak Music Hall","Music"],["2026-12-09","Futurebirds: Far Out Country Tour","The Heights Theater","Music"],["2026-12-09","Quiet Light","White Oak Music Hall","Music"],["2026-12-10","Joshua Ray Walker with John Baumann","The Heights Theater","Music"],["2026-12-12","Lights in the Heights","Woodland Heights (Highland, Omar and the esplanades)","Holiday"],["2026-12-12","Jack Ingram: Acoustic Holiday Tour","The Heights Theater","Holiday"],["2026-12-13","Heights Mercantile Farmers Market","Heights Mercantile","Market"],["2026-12-13","The Secret Sisters with Caleb Elliott","The Heights Theater","Music"],["2026-12-15","A John Waters Christmas","The Heights Theater","Holiday"],["2026-12-17","Alejandro Escovedo & The Electric Saints","The Heights Theater","Music"],["2026-12-19","The Lemon Twigs","The Heights Theater","Music"],["2026-12-21","Kat Edmonson: Have Your Merry Christmas With Me","The Heights Theater","Holiday"],["2026-12-27","Heights Mercantile Farmers Market","Heights Mercantile","Market"]];
+var EV = [["2026-12-09", "Quiet Light", "White Oak Music Hall", "Music"], ["2026-12-09", "Futurebirds: Far Out Country Tour", "The Heights Theater", "Music"], ["2026-12-10", "Joshua Ray Walker with John Baumann", "The Heights Theater", "Music"], ["2026-12-12", "Lights in the Heights", "Woodland Heights (Highland and Omar)", "Holiday"], ["2026-12-12", "Jack Ingram: Acoustic Holiday Tour with Waylon Payne", "The Heights Theater", "Holiday"], ["2026-12-13", "Heights Mercantile Farmers Market", "Heights Mercantile", "Market"], ["2026-12-13", "The Secret Sisters with Caleb Elliott", "The Heights Theater", "Music"], ["2026-12-13", "Scott Bradlee’s Postmodern Jukebox", "White Oak Music Hall (Downstairs)", "Music"], ["2026-12-15", "A John Waters Christmas", "The Heights Theater", "Holiday"], ["2026-12-16", "Marlowe & Meade’s Christmas Vacation", "The Heights Theater", "Holiday"], ["2026-12-17", "Alejandro Escovedo & The Electric Saints", "The Heights Theater", "Music"], ["2026-12-19", "The Lemon Twigs", "The Heights Theater", "Music"], ["2026-12-21", "Kat Edmonson: Have Your Merry Christmas With Me", "The Heights Theater", "Holiday"], ["2026-12-27", "Heights Mercantile Farmers Market", "Heights Mercantile", "Market"], ["2027-01-09", "KT Tunstall Live with Noah Vonne", "The Heights Theater", "Music"], ["2027-01-10", "Heights Mercantile Farmers Market", "Heights Mercantile", "Market"], ["2027-01-22", "Ray Wylie Hubbard", "The Heights Theater", "Music"], ["2027-01-23", "Hard Night’s Day", "The Heights Theater", "Music"], ["2027-01-24", "Heights Mercantile Farmers Market", "Heights Mercantile", "Market"], ["2027-02-07", "Texas Headhunters", "The Heights Theater", "Music"]];
 var cst = this.state, CM = calModel(EV, cst.cv, cst.cw, cst.cm, cst.cc), selfC = this;
 CM.weekSel = CM.isWeek ? 'true' : 'false'; CM.monthSel = CM.isMonth ? 'true' : 'false';
 CM.weekTab = "padding: 10px 18px; border-radius: 999px; border: 0; cursor: pointer; font: 700 12px/1 'DM Sans', system-ui, sans-serif; letter-spacing: .16em; text-transform: uppercase; " + (CM.isWeek ? 'background: #A51F26; color: #FFFFFF' : 'background: transparent; color: #A51F26');
