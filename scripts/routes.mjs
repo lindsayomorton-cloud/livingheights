@@ -12,7 +12,7 @@ export const DRAPER = {
   'Listing Video Template': { route: '/video-guide/listing/', slug: 'listing-video', title: 'Listing Video Template · Draper Real Estate', noindex: true },
   'Neighborhood Tour Template': { route: '/video-guide/neighborhood-tour/', slug: 'neighborhood-tour', title: 'Neighborhood Tour Template · Draper Real Estate', noindex: true },
 };
-export const HEIGHTS = ['index', 'neighborhoods', 'schools', 'food', 'events', 'news', 'history', 'guides', 'music', 'homes'];
+export const HEIGHTS = ['index', 'neighborhoods', 'schools', 'food', 'events', 'news', 'history', 'guides', 'music', 'homes', 'lauren'];
 export const heightsRoute = (n) => (n === 'index' ? '/heights/' : `/heights/${n}/`);
 
 // Cross-site links. On Cloudflare Pages builds, Living in the Heights links from the
