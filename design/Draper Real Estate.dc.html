@@ -202,7 +202,8 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #2456
     </div>
   </section>
 
-  <section id="portfolio" data-screen-label="Homes" style="background:linear-gradient(180deg,var(--color-bg) 0%,#F6EEE3 40%,#F6EEE3 70%,var(--color-bg) 100%);position:relative;isolation:isolate;max-width:1360px;margin:0 auto;padding:0 clamp(20px,5vw,56px) clamp(80px,11vw,150px);box-sizing:border-box;display:flex;flex-direction:column;gap:clamp(32px,4vw,48px);scroll-margin-top:80px">
+  <div aria-hidden="true" style="display:flex;align-items:center;gap:20px;max-width:1360px;margin:clamp(40px,6vw,80px) auto;padding:0 clamp(20px,5vw,56px);box-sizing:border-box"><span style="flex:1;height:1px;background:rgba(19,41,111,.14)"></span><span style="flex:none;width:20px;height:23px;background:rgba(19,41,111,.4);-webkit-mask:url(img/lauren-draper-mark.webp) center/contain no-repeat;mask:url(img/lauren-draper-mark.webp) center/contain no-repeat"></span><span style="flex:1;height:1px;background:rgba(19,41,111,.14)"></span></div>
+<section id="portfolio" data-screen-label="Homes" style="background:linear-gradient(180deg,var(--color-bg) 0%,#F6EEE3 40%,#F6EEE3 70%,var(--color-bg) 100%);position:relative;isolation:isolate;max-width:1360px;margin:0 auto;padding:0 clamp(20px,5vw,56px) clamp(80px,11vw,150px);box-sizing:border-box;display:flex;flex-direction:column;gap:clamp(32px,4vw,48px);scroll-margin-top:80px">
     <img src="img/icon-bungalow.webp" alt="" aria-hidden="true" style="position:absolute;z-index:-1;right:clamp(0px,2vw,40px);top:clamp(-120px,-8vw,-40px);width:min(70%,760px);height:auto;display:block;opacity:.1;pointer-events:none">
     <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:24px">
       <div style="display:flex;flex-direction:column;gap:12px">
@@ -220,7 +221,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #2456
         <a href="{{ p.url }}" target="_blank" rel="noopener" class="zoom" style="grid-column:{{ p.span }};display:flex;flex-direction:column;gap:14px;text-decoration:none;color:var(--color-text);background:#FFFFFF;border-radius:28px;padding:12px 12px 22px;box-shadow:0 6px 24px rgba(165,31,38,.08)">
           <div style="position:relative;aspect-ratio:{{ p.ratio }};border-radius:20px;overflow:hidden;background:var(--lav)">
             <image-slot id="re-prop-{{ p.id }}" shape="rect" src="{{ p.img }}" placeholder="Property photograph"></image-slot>
-            <span style="position:absolute;top:16px;left:16px;padding:6px 14px;border-radius:999px;background:var(--color-bg);font-size:11px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;pointer-events:none">{{ p.listingStatus }}</span>
+            <span style="position:absolute;top:16px;left:16px;display:flex;align-items:center;gap:7px;padding:8px 14px 6px;border-radius:999px 999px 6px 6px;background:var(--color-bg);font-size:11px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;pointer-events:none"><span aria-hidden="true" style="flex:none;width:10px;height:12px;background:currentColor;-webkit-mask:url(img/lauren-draper-mark.webp) center/contain no-repeat;mask:url(img/lauren-draper-mark.webp) center/contain no-repeat"></span>{{ p.listingStatus }}</span>
           </div>
           <div style="display:flex;flex-direction:column;gap:6px;padding:0 8px">
             <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px"><span style="font-family:var(--font-heading);font-size:{{ p.size }};line-height:1.05">{{ p.address }}</span><span style="font-size:16px;font-weight:500;white-space:nowrap">{{ p.priceLabel }}</span></div>
@@ -347,7 +348,8 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #2456
   
   
 
-  <section data-screen-label="Articles" style="background:linear-gradient(180deg,var(--color-bg) 0%,var(--lav) 25%,var(--lav) 75%,var(--color-bg) 100%)">
+  <div aria-hidden="true" style="display:flex;align-items:center;gap:20px;max-width:1360px;margin:clamp(40px,6vw,80px) auto;padding:0 clamp(20px,5vw,56px);box-sizing:border-box"><span style="flex:1;height:1px;background:rgba(19,41,111,.14)"></span><span style="flex:none;width:20px;height:23px;background:rgba(19,41,111,.4);-webkit-mask:url(img/lauren-draper-mark.webp) center/contain no-repeat;mask:url(img/lauren-draper-mark.webp) center/contain no-repeat"></span><span style="flex:1;height:1px;background:rgba(19,41,111,.14)"></span></div>
+<section data-screen-label="Articles" style="background:linear-gradient(180deg,var(--color-bg) 0%,var(--lav) 25%,var(--lav) 75%,var(--color-bg) 100%)">
     <div style="max-width:1360px;margin:0 auto;padding:clamp(80px,11vw,140px) clamp(20px,5vw,56px);box-sizing:border-box;display:flex;flex-direction:column;gap:clamp(32px,4vw,48px)">
       <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:20px">
         <div style="display:flex;flex-direction:column;gap:12px"><span style="font-size:12px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:#2456D6">From Lauren’s notebook</span><h2 data-reveal="" style="margin:0;font-family:var(--font-heading);font-weight:500;letter-spacing:-.015em;font-size:clamp(40px,5vw,72px);line-height:1">Real estate, <span style="font-style:italic">considered.</span></h2></div>
