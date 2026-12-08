@@ -62,11 +62,14 @@ select:focus,input[type=text]:focus,textarea:focus{border-color:#174BFF;box-shad
 <p>Your pick is on its way to Lindsay. Watch for it on the site.</p>
 <a href="?">Share another</a>
 </section>
+<section class="thanks" id="oops" aria-live="polite">
+<h2>That didn’t go through.</h2>
+<p>Nothing was lost on your end. Try once more, or text Lindsay your pick.</p>
+<a href="?">Try again</a>
+</section>
 
-<form id="pick" action="https://formsubmit.co/lindsayomorton@gmail.com" method="POST" enctype="multipart/form-data">
+<form id="pick" action="/api/lauren-pick" method="POST" enctype="multipart/form-data">
 <input type="hidden" name="_subject" id="subject" value="Lauren's Pick">
-<input type="hidden" name="_template" value="table">
-<input type="hidden" name="_captcha" value="false">
 <input type="hidden" name="_next" id="next" value="">
 <input type="hidden" name="Prompt" id="promptField" value="">
 <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -182,6 +185,7 @@ select:focus,input[type=text]:focus,textarea:focus{border-color:#174BFF;box-shad
 (function(){
   var qs = new URLSearchParams(location.search), f = document.getElementById('pick');
   if (qs.get('sent')) { f.style.display = 'none'; document.getElementById('thanks').classList.add('on'); }
+  if (qs.get('error')) { f.style.display = 'none'; document.getElementById('oops').classList.add('on'); }
   var q = qs.get('q');
   if (q) { var p = document.getElementById('prompt'); p.textContent = q; p.hidden = false; document.getElementById('promptField').value = q; }
   var next = location.origin + location.pathname + '?sent=1';
@@ -189,7 +193,7 @@ select:focus,input[type=text]:focus,textarea:focus{border-color:#174BFF;box-shad
   var sel = document.getElementById('place'), other = document.getElementById('otherPlace');
   sel.addEventListener('change', function(){ var on = sel.value === 'Somewhere else'; other.classList.toggle('on', on); other.required = on; if (on) other.focus(); });
 
-  // Shrink phone photos so up to 4 fit in one email (FormSubmit caps a submission at 10 MB).
+  // Shrink phone photos so up to 4 fit in one email (keeps each submission well under the email size limit).
   var input = document.getElementById('photos'), thumbs = document.getElementById('thumbs');
   function shrink(file){
     return new Promise(function(res){
